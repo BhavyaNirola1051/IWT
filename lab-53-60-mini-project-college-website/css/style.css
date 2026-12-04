@@ -1,0 +1,3 @@
+.hero{background:linear-gradient(135deg,#1f3a5f,#2a6fdb);color:#fff;padding:80px 0}
+.hoverlift{transition:transform .3s,box-shadow .3s}
+.hoverlift:hover{transform:translateY(-6px);box-shadow:0 8px 18px rgba(0,0,0,.2)}

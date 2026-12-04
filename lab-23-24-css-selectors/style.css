@@ -1,0 +1,9 @@
+#profile{font-family:Verdana;color:#333;max-width:600px;margin:20px auto}
+p{margin:6px 0}
+.skill{color:blue}
+.skill.highlight{background:#fff3b0}
+#unique{color:purple}
+#winner{color:green}
+a[href^="https"]{color:red}
+#profile > ul > li{list-style:square}
+h1,p#unique{text-decoration:underline}

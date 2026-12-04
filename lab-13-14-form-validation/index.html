@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Validated Registration</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Registration (with Validation)</h1></header><main>
+<form action="#" method="post">
+<p><label>Name: <input type="text" name="n" required minlength="3" maxlength="40" pattern="[A-Za-z ]+" title="Letters and spaces only"></label></p>
+<p><label>Email: <input type="email" name="e" required></label></p>
+<p><label>Phone: <input type="tel" name="p" required pattern="[6-9][0-9]{9}" title="10-digit Indian mobile number"></label></p>
+<p><label>Age: <input type="number" name="a" min="16" max="35" required></label></p>
+<p><label>Date of Birth: <input type="date" name="d" max="2010-12-31" required></label></p>
+<p><label>Password: <input type="password" name="pw" required minlength="8" maxlength="20"></label></p>
+<p><label>Website: <input type="url" name="u" placeholder="https://"></label></p>
+<p><button>Submit</button></p></form></main>
+</body>
+</html>
